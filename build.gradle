@@ -108,7 +108,7 @@ repositories {
 
 dependencies {
     minecraft 'net.minecraftforge:forge:1.20.1-47.4.13'
-    implementation fg.deobf("com.ferreusveritas.dynamictrees:DynamicTrees-1.20.1:1.4.10")
+    implementation fg.deobf("com.ferreusveritas.dynamictrees:DynamicTrees-1.20.1:1.4.11")
     runtimeOnly fg.deobf("curse.maven:hexerei-548599:6314111")
     // SOURCE fixture: exact BOTH-side production Patchouli 85 pin; supplies Dynamic Trees' native guide recipe serializer.
     runtimeOnly fg.deobf("curse.maven:patchouli-306770:7731017")
